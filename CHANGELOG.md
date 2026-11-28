@@ -4,7 +4,7 @@
 
 <section class="release" id="unreleased">
 
-## Unreleased (2026-11-10)
+## Unreleased (2026-11-28)
 
 <section class="features">
 
@@ -22,6 +22,7 @@
 
 <details>
 
+-   [`61fde61`](https://github.com/stdlib-js/stdlib/commit/61fde61cf6ea38432509b396997fb84ae731b4fb) - **test:** clean-up and align native and non-native tests [(#16863)](https://github.com/stdlib-js/stdlib/pull/16863) _(by Ujjwal Verma)_
 -   [`09c6646`](https://github.com/stdlib-js/stdlib/commit/09c664695231fa2f5a248997e96b20de6a627c3c) - **docs:** fix return type _(by Athan Reines)_
 -   [`b490c62`](https://github.com/stdlib-js/stdlib/commit/b490c6253777ca912bb4838b20c2b5d87766dbb7) - **docs:** add notes _(by Athan Reines)_
 -   [`d9c7993`](https://github.com/stdlib-js/stdlib/commit/d9c7993df3cdfd035f4319e2704c03c4a6a465b7) - **chore:** modernize examples and benchmarks _(by Athan Reines)_
@@ -37,10 +38,11 @@
 
 ### Contributors
 
-A total of 2 people contributed to this release. Thank you to the following contributors:
+A total of 3 people contributed to this release. Thank you to the following contributors:
 
 -   Athan Reines
 -   Kaustubh Patange
+-   Ujjwal Verma
 
 </section>
 
